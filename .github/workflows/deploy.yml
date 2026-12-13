@@ -88,6 +88,10 @@ jobs:
       - name: Copy Comment CSS
         run: cp -r ./comment-css ./dist/comment-css
 
+      # 自動返信 bot の説明ページとプライバシーポリシーをコピー
+      - name: Copy YouTube comment bot pages
+        run: cp -r ./youtube-comment-bot ./dist/youtube-comment-bot
+
       # Jekyll処理を無効化するファイルを作成
       - name: Create .nojekyll file
         run: touch ./dist/.nojekyll
